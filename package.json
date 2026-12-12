@@ -1,0 +1,11 @@
+{
+  "name": "tobin-research",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "analyze": "node src/cli.ts"
+  }
+}

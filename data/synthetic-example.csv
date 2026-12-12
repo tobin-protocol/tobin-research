@@ -1,0 +1,6 @@
+from,to,asset,amount
+A,B,USDC,100
+B,C,USDC,100
+C,A,USDC,100
+A,C,EURC,50
+C,B,EURC,20
